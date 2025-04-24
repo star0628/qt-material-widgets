@@ -12,7 +12,11 @@ AppBarSettingsEditor::AppBarSettingsEditor(QWidget *parent)
 {
     QLabel *label = new QLabel("Inbox");
     label->setAttribute(Qt::WA_TranslucentBackground);
+#if QT_VERSION >= QT_VERSION_CHECK(5, 12, 0)
+    label->setForegroundRole(QPalette::WindowText);
+#else
     label->setForegroundRole(QPalette::Foreground);
+#endif
     label->setContentsMargins(6, 0, 0, 0);
 
     QPalette palette = label->palette();

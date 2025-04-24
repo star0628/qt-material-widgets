@@ -1,5 +1,6 @@
 TEMPLATE = lib
 CONFIG += staticlib
+QT += statemachine
 SOURCES = \
     qtmaterialavatar.cpp \
     lib/qtmaterialstyle.cpp \
